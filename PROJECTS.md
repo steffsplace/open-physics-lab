@@ -52,6 +52,10 @@ Related conceptual material is maintained in
   https://github.com/steffsplace/Charging_LoadMgmt_NodeRED
 
 
+### Smart Building Platform
+
+- [PowerPoint presentation (German)](./energy/smart-building-platform.pptx) on building automation, energy management, and platform architecture.
+
 Related engineering documentation is maintained in  
 **`energy/README.md`**.
 
