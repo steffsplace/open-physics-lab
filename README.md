@@ -13,6 +13,11 @@ energy systems, and computational infrastructure.
 Developed and maintained by
 Stefan Eberle — Senior Systems Engineer & Technical Educator
 
+## Presentations
+
+- **AI & Education** · [AI Education Concept (PowerPoint)](./docs/ai-education-concept/ai-education-concept.pptx)
+- **Energy & Automation** · [Smart Building Platform (PowerPoint, German)](./energy/smart-building-platform.pptx)
+
 ---
 
 ## Core Themes

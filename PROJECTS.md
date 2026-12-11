@@ -92,6 +92,13 @@ Related engineering documentation is maintained in
 
 ---
 
+## AI & Education
+
+- [AI Education Concept presentation](./docs/ai-education-concept/ai-education-concept.pptx) — *starting*
+- Covers human–AI collaboration in technical education, with a practical GitHub review workflow.
+
+---
+
 ## Project Status Legend
 
 - **starting** — early-stage exploration and setup
