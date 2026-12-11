@@ -3,8 +3,6 @@
 An open and collaborative workspace for applied and experimental physics, 
 systems engineering, and the study of physical flow systems.
 
-**[AI & Education](./docs/ai-education-concept/ai-education-concept.pptx)** · PowerPoint presentation on human–AI collaboration in technical education.
-
 This repository serves as the entry point to my work as a college educator (GBS SG), 
 together with projects developed with students and collaborators.
 
@@ -14,6 +12,11 @@ energy systems, and computational infrastructure.
 
 Developed and maintained by
 Stefan Eberle — Senior Systems Engineer & Technical Educator
+
+## Presentations
+
+- **AI & Education** · [AI Education Concept (PowerPoint)](./docs/ai-education-concept/ai-education-concept.pptx)
+- **Energy & Automation** · [Smart Building Platform (PowerPoint, German)](./energy/smart-building-platform.pptx)
 
 ---
 
