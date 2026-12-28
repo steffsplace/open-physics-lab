@@ -18,6 +18,7 @@ Stefan Eberle — Senior Systems Engineer & Technical Educator
 - **AI & Education** · [AI Education Concept (PowerPoint)](./docs/ai-education-concept/ai-education-concept.pptx)
 - **Energy & Automation** · [Smart Building Platform (PowerPoint, German)](./energy/smart-building-platform.pptx)
 - **Energy & Automation** · [Modular Energy Management System — V0.1 (PowerPoint, English)](./energy/modular-ems-v0.1.pptx)
+- **Energy & Automation** · [Modular Energy Management System — V0.3 (PowerPoint, English)](./energy/modular-ems-v0.3.pptx)
 
 ---
 
